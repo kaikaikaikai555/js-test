@@ -1,0 +1,4 @@
+.watch-display {
+  display: flex;
+  justify-content: start; /* 子要素を均等に横配置する設定 */
+}
